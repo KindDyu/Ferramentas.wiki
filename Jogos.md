@@ -2,6 +2,10 @@
 
 - ⭐ [IsThereAnyDeal](https://isthereanydeal.com/) (promoções) · [Giveaways](https://isthereanydeal.com/giveaways/) (jogos grátis) - Site de comparação de preços. Abrangendo mais de 30 lojas em diversas regiões, rastreando pacotes, vouchers e brindes.
 
+
+
+
+
 <h1 align="center" id="launcher">Launcher</h1>
 
 - ⭐ [Hydra Launcher](https://github.com/hydralauncher/hydra) - Plataforma de jogos de código aberto criada para ser a única ferramenta de que você precisa.
@@ -11,8 +15,12 @@
 - ⭐ [Lutris](https://lutris.net/) - Plataforma de preservação de videogames que visa manter sua coleção de videogames ativa e funcionando nos próximos anos.
 - ⭐ [RecompLauncher](https://recomplauncher.com/) - Instale e atualize jogos recompilados para PC. Sem conta, sem arquivos de jogos: **traga seu próprio disco**.
 
+
+
+
+
 <h1 align="center" id="otimização">Otimização</h1>
 
-- ⭐ [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
+- ⭐ [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) - Utilitário de jogo completo para geração e dimensionamento de quadros
 - ⭐ [MFG SUPER MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION)
-- ⭐ [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - Elimina os "stutters" (travadas) que acontecem quando o jogo precisa compilar um shader no meio da cena.
+- ⭐ [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - O SCSKiller cria os shaders dos seus jogos com antecedência, para que o jogo não pare de compilá-los enquanto você joga.
