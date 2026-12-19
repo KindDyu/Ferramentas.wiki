@@ -1,3 +1,18 @@
+<h1 align="center">Streaming</h1>
+
+- ⭐ [Stremio](https://www.stremio.com/) - O Stremio é um centro de mídia moderno que oferece a liberdade de assistir a tudo o que você quiser.
+   - [Stremio Addons](https://stremio-addons.net/)
+      - ⭐ [FrostStream](https://stremio-addons.net/addons/froststream) - Filmes, séries e canais ao vivo com reprodução rapida, multiplas fontes para assistir, e sobretudo sem travamentos e com ótima qualidade. Aproveite sem interrupções.
+      - [Torrentio](https://stremio-addons.net/addons/torrentio) - Oferece streams de torrent a partir de provedores de torrent rastreados.
+      - [FenixFlix](https://stremio-addons.net/addons/fenixflix) - Addon de filmes, séries, novelas, doramas e animes dublados e legendados em português (PT-BR), com conteúdos em qualidade HD e 4K.
+- ⭐ [Nuvio](https://nuvio.tv/) - Um reprodutor de mídia gratuito e de código aberto para o seu celular, seu computador e a TV que você já tem. Reproduza o conteúdo de mídia que você já possui, e o Nuvio transforma-o em uma biblioteca com capas, avaliações, legendas e o ponto em que você parou salvo em todas as telas.
+
+> [!TIP]
+> O **Nuvio** utiliza os mesmos addons do [**Stremio**](#Stremio).
+
+
+
+
 <h1 align="center">Gerenciadores de Downloads</h1>
 
 - ⭐ [Ghost Downloader](https://github.com/XiaoYouChR/Ghost-Downloader-3) - O único downloader que você precisa.
