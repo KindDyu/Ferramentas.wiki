@@ -1,4 +1,4 @@
-<h1 align="center" id="promocoes">Promoções e Sorteios</h1>
+<h1 align="center">Promoções e Sorteios</h1>
 
 - ⭐ [IsThereAnyDeal](https://isthereanydeal.com/) (promoções) · [Giveaways](https://isthereanydeal.com/giveaways/) (jogos grátis) - Site de comparação de preços. Abrangendo mais de 30 lojas em diversas regiões, rastreando pacotes, vouchers e brindes.
 
@@ -6,7 +6,7 @@
 
 
 
-<h1 align="center" id="launcher">Launcher</h1>
+<h1 align="center">Launcher</h1>
 
 - ⭐ [Hydra Launcher](https://github.com/hydralauncher/hydra) - Plataforma de jogos de código aberto criada para ser a única ferramenta de que você precisa.
    - Existem diversas fontes de download criadas pela comunidade. Todas as fontes conhecidas estão reunidas no [Hydra Library](https://library.hydra.wiki/sources/).
@@ -19,7 +19,7 @@
 
 
 
-<h1 align="center" id="otimização">Otimização</h1>
+<h1 align="center">Otimização</h1>
 
 - ⭐ [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) - Utilitário de jogo completo para geração e dimensionamento de quadros
 - ⭐ [MFG SUPER MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION)
