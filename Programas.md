@@ -29,3 +29,7 @@
 
 - ⭐ [Ventoy](https://www.ventoy.net/en/index.html) - Com o Ventoy, você não precisa formatar o disco repetidamente, basta arrastar e soltar os arquivos na unidade USB e inicializá-los diretamente.
 - [Rufus](https://rufus.ie/pt_BR/) (Windows) - Crie drives USB inicializáveis de forma fácil.
+
+<h1 align="center">Ferramentas de código aberto</h1>
+
+- ⭐ [ArtCraft Launcher](https://github.com/storytold/craft-launcher) - Um lugar para instalar, atualizar e abrir todos os aplicativos no Craft App Suite, reconstruído em Rust puro.
