@@ -2,6 +2,7 @@
 
 - ⭐ [cliamp](https://www.cliamp.stream/) - Reprodutor de música para terminal inspirado no Winamp.
 - ⭐ [GoAnime](https://github.com/alvarorichard/GoAnime) - Assista anime direto do terminal.
+- [aria2](https://aria2.github.io/) - Gerenciador de downloads pelo terminal.
 
 <h1 align="center">Homelab</h1>
 
