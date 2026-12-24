@@ -8,7 +8,7 @@
 - ⭐ [Nuvio](https://nuvio.tv/) - Um reprodutor de mídia gratuito e de código aberto para o seu celular, seu computador e a TV que você já tem. Reproduza o conteúdo de mídia que você já possui, e o Nuvio transforma-o em uma biblioteca com capas, avaliações, legendas e o ponto em que você parou salvo em todas as telas.
 
 > [!TIP]
-> O **Nuvio** utiliza os mesmos addons do [**Stremio**](#Stremio).
+> O **Nuvio** utiliza os mesmos addons do **Stremio**.
 
 <h1 align="center">Gerenciadores de Downloads</h1>
 
