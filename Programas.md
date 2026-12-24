@@ -19,6 +19,12 @@
 
 - ⭐ [qBittorrent](https://www.qbittorrent.org/) - O projeto qBittorrent visa fornecer uma alternativa de software de código aberto ao μTorrent.
 
+<h1 align="center">Otimização</h1>
+
+- ⭐ [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) - Utilitário de jogo completo para geração e dimensionamento de quadros.
+- ⭐ [MFG SUPER MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION)
+- ⭐ [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - O SCSKiller cria os shaders dos seus jogos com antecedência, para que o jogo não pare de compilá-los enquanto você joga.
+
 <h1 align="center">USB inicializáveis</h1>
 
 - ⭐ [Ventoy](https://www.ventoy.net/en/index.html) - Com o Ventoy, você não precisa formatar o disco repetidamente, basta arrastar e soltar os arquivos na unidade USB e inicializá-los diretamente.
