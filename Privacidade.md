@@ -136,6 +136,15 @@
 
 > As ferramentas de IA são poderosas, mas muitas vezes exigem muitos dados — opções que respeitam a privacidade permitem que você se beneficie delas sem inserir suas contribuições em pipelines de treinamento.
 
+### Nuvem
 - ⭐ [Proton Lumo](https://lumo.proton.me/)
-- ⭐ [Duck](https://duck.ai/)
+- ⭐ [Duck.ai](https://duck.ai/)
+- ⭐ [Venice](https://venice.ai/)
+- ⭐ [Pergunte ao Brave](https://search.brave.com/ask) 🞄 [Leo](https://brave.com/leo) | [Navegadores →](#Navegadores)
+
+### Local
 - ⭐ [Unsloth Desktop](https://unsloth.ai/docs/desktop)
+- [Ollama](https://ollama.com/)
+- [Jan](https://www.jan.ai/)
+- [LM Studio](https://lmstudio.ai/)
+- [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (Android e iOS/iPadOS)
